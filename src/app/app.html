@@ -1,0 +1,252 @@
+<header class="site-header">
+  <a class="brand" href="#inicio" aria-label="Uniflowtech">
+    <img src="uniflowtech-logo.png" alt="Uniflowtech" />
+  </a>
+
+  <nav class="nav-links" aria-label="Navegacao principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#solucoes">Servicos</a>
+    <a href="#metodo">Sobre</a>
+    <a href="#suporte">Suporte</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <a class="header-action" href="#contato">Fale conosco</a>
+</header>
+
+<main id="inicio">
+  <section class="hero-section">
+    <div class="hero-copy">
+      <span class="eyebrow">Desenvolvimento de sistemas para negocios em movimento</span>
+      <h1>Sistemas que simplificam sua operação.</h1>
+      <p>
+        Criamos plataformas web, integrações e suporte técnico para empresas que querem crescer com
+        mais controle, agilidade e seguranca.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-action" href="#contato">Solicitar atendimento</a>
+        <a class="secondary-action" href="#solucoes">Ver solucoes</a>
+      </div>
+
+      <div class="hero-proof" aria-label="Principais frentes de atuacao">
+        <span>Sistemas web</span>
+        <span>Integracoes</span>
+        <span>Suporte especializado</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Uniflowtech em resumo">
+      <div class="visual-card">
+        <span>01</span>
+        <strong>Academias</strong>
+        <p>Gestao de alunos, planos e indicadores.</p>
+      </div>
+      <div class="visual-card">
+        <span>02</span>
+        <strong>Concessionarias - autopeças e oficinas</strong>
+        <p>Hub integrado para operacoes e atendimento.</p>
+      </div>
+      <div class="visual-card">
+        <span>03</span>
+        <strong>Financeiro</strong>
+        <p>Controle e previsibilidade em desenvolvimento.</p>
+      </div>
+      <div class="visual-card">
+        <span>04</span>
+        <strong>Sistemas personalizados</strong>
+        <p>Entendemos a sua necessidade e desenvolvemos a melhor ferramenta para sua empresa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section intro-section" aria-label="Sobre a Uniflowtech">
+    <div>
+      <span class="section-label">Quem somos</span>
+      <h2>Tecnologia pensada para o fluxo real da sua empresa.</h2>
+    </div>
+    <p>
+      Unimos desenvolvimento, visão de processo e suporte proximo para criar soluçoess simples de
+      usar, faceis de evoluir e alinhadas ao dia a dia do negocio.
+    </p>
+  </section>
+
+  <section class="section" id="solucoes">
+    <div class="section-heading">
+      <span class="section-label">Soluçoes</span>
+      <h2>Soluçoes digitais para rotinas mais claras</h2>
+    </div>
+
+    <div class="solutions-grid">
+      <article class="solution-card">
+        <div class="card-icon">01</div>
+        <h3>Sistema de gerenciamento de academias</h3>
+        <p>
+          Controle de alunos, planos, atendimentos e indicadores para academias que buscam mais
+          organizacao.
+        </p>
+      </article>
+
+      <article class="solution-card featured">
+        <div class="card-icon">02</div>
+        <h3>Hub integrado para concessionarias - autopeças e Oficinas</h3>
+        <p>
+          Conecte vendas, pos-venda, gestao e atendimento em uma rotina centralizada.
+        </p>
+      </article>
+
+      <article class="solution-card">
+        <div class="card-icon">03</div>
+        <h3>Sistema de gestao financeira</h3>
+        <p>
+          Em desenvolvimento para apoiar lancamentos, contas, caixa e acompanhamento financeiro.
+        </p>
+      </article>
+
+      <article class="solution-card">
+        <div class="card-icon">04</div>
+        <h3>Sistemas personalizados</h3>
+        <p>
+          Entendemos a sua necessidade e desenvolvemos a melhor ferramenta para sua empresa.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section method-section" id="metodo">
+    <div class="section-heading">
+      <span class="section-label">Metodo</span>
+      <h2>Do problema ao sistema em uso</h2>
+    </div>
+
+    <div class="steps">
+      <div>
+        <span>Diagnostico</span>
+        <p>Entendemos o fluxo, os gargalos e as prioridades.</p>
+      </div>
+      <div>
+        <span>Construcao</span>
+        <p>Desenvolvemos em etapas, com validacao continua.</p>
+      </div>
+      <div>
+        <span>Evolucao</span>
+        <p>Acompanhamos a implantacao, suporte e melhorias.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="support-band" id="suporte">
+    <div>
+      <span class="section-label">Suporte ao cliente</span>
+      <h2>Suporte proximo para manter sua operacao fluindo.</h2>
+    </div>
+    <p>
+      Acompanhamos o cliente na implantacao, orientacao de uso, ajustes e evolucao das ferramentas.
+    </p>
+  </section>
+
+  <section class="contact-section" id="contato">
+    <div>
+      <span class="section-label">Contato</span>
+      <h2>Vamos conversar sobre o seu projeto?</h2>
+      <p>
+        Envie sua mensagem por e-mail ou inicie uma conversa pelo WhatsApp.
+      </p>
+    </div>
+
+    <form class="contact-form" #messageForm="ngForm" (ngSubmit)="sendEmail()">
+      <div class="form-grid">
+        <label>
+          <span>Nome</span>
+          <input
+            type="text"
+            name="name"
+            [(ngModel)]="contactForm.name"
+            autocomplete="name"
+            required
+            placeholder="Seu nome"
+          />
+        </label>
+
+        <label>
+          <span>Empresa</span>
+          <input
+            type="text"
+            name="company"
+            [(ngModel)]="contactForm.company"
+            autocomplete="organization"
+            placeholder="Nome da empresa"
+          />
+        </label>
+
+        <label>
+          <span>E-mail</span>
+          <input
+            type="email"
+            name="email"
+            [(ngModel)]="contactForm.email"
+            autocomplete="email"
+            required
+            placeholder="voce@empresa.com"
+          />
+        </label>
+
+        <label>
+          <span>WhatsApp</span>
+          <input
+            type="tel"
+            name="phone"
+            [(ngModel)]="contactForm.phone"
+            autocomplete="tel"
+            placeholder="(00) 00000-0000"
+          />
+        </label>
+      </div>
+
+      <label>
+        <span>Interesse</span>
+        <select name="interest" [(ngModel)]="contactForm.interest" required>
+          <option>Desenvolvimento de sistemas</option>
+          <option>Sistema para academias</option>
+          <option>Hub para concessionarias</option>
+          <option>Sistema de gestao financeira</option>
+          <option>Suporte e evolucao de sistema</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Mensagem</span>
+        <textarea
+          name="message"
+          [(ngModel)]="contactForm.message"
+          rows="5"
+          required
+          placeholder="Descreva brevemente o que sua empresa precisa"
+        ></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button class="primary-action" type="submit" [disabled]="messageForm.invalid">
+          Enviar por e-mail
+        </button>
+        <button
+          class="whatsapp-action"
+          type="button"
+          [disabled]="messageForm.invalid"
+          (click)="sendWhatsapp()"
+        >
+          Enviar pelo WhatsApp
+        </button>
+      </div>
+
+      <p class="contact-note">
+        E-mail: {{ contactConfig.email }} | Site: {{ contactConfig.site }}
+      </p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>Uniflowtech</span>
+  <span>Desenvolvimento de sistemas, integracoes e suporte.</span>
+</footer>
