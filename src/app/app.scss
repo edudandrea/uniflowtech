@@ -750,6 +750,11 @@ p {
   background: var(--surface);
 }
 
+.contact-section h2 + p {
+  max-width: 42rem;
+  margin-top: clamp(1.25rem, 2vw, 1.8rem);
+}
+
 .contact-section::before {
   position: absolute;
   inset: 0;
