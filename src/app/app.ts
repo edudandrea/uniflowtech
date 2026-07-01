@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
 })
 export class App {
   protected readonly contactConfig = {
-    email: 'contato@uniflowtech.com.br',
+    email: 'people@uniflowtech.com.br',
     whatsappNumber: '51985415475',
     site: 'uniflowtech.com.br',
   };
